@@ -19,6 +19,8 @@ Latitude 10 builds software for clients. Send a brief at https://latitude10.tech
 
 Prices are in US dollars, excluding taxes. Hourly work has a one-hour minimum and is billed in whole hours. The monthly rate is a full-time month of about 20 working days. Pricing: https://latitude10.tech/pricing
 
+Often, an hour of our work does what used to take a day, and a week what used to take a month. AI does the repetitive work, and an experienced engineer reviews every change. Your project’s timeline is in the proposal, before you sign.
+
 How a project works:
 
 1. Brief: Six short steps at /start. Attach designs and specs, and ask for an NDA first if you need one.
