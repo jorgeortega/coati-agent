@@ -322,3 +322,35 @@ When an AI agent buys from Latitude 10, the person or company that runs the agen
 ## Contact
 
 - jorge@latitude10.tech
+
+## En español
+
+El sitio está en español en las páginas de abajo; cada una tiene su versión en inglés bajo /en. El resto del sitio está en inglés.
+
+- Inicio: https://latitude10.tech/ (en inglés: https://latitude10.tech/en)
+- Precios: https://latitude10.tech/pricing (en inglés: https://latitude10.tech/en/pricing)
+- Cómo trabajamos: https://latitude10.tech/how-we-work (en inglés: https://latitude10.tech/en/how-we-work)
+- Productos: https://latitude10.tech/products (en inglés: https://latitude10.tech/en/products)
+- Empezar un proyecto: https://latitude10.tech/start (en inglés: https://latitude10.tech/en/start)
+
+Latitude 10 es un estudio de desarrollo de software. Nos cuenta qué necesita su empresa y lo construimos: una tienda, un sistema, una app o un asistente con IA. Paga por hora, por día o por mes, y el código es suyo.
+
+Precios:
+
+- Por hora: USD 60 la hora. Un arreglo, una revisión, una conexión entre sistemas o una segunda opinión sobre su software.
+- Por día: USD 480 el día. Una función nueva, un prototipo o unos días de trabajo enfocado.
+- Por mes: USD 9.600 al mes. Un producto que se construye durante meses, con nosotros como su equipo de desarrollo.
+
+Precios en dólares estadounidenses, más impuestos. El trabajo por hora tiene un mínimo de una hora y se cobra en horas completas. El precio mensual es un mes de tiempo completo, de unos 20 días hábiles.
+
+Muchas veces, en una hora hacemos lo que antes llevaba un día; en una semana, lo que antes llevaba un mes. La inteligencia artificial hace el trabajo repetitivo, y un ingeniero con experiencia revisa cada cambio. El plazo de su proyecto va en la propuesta, antes de que firme.
+
+Cómo trabajamos:
+
+1. Nos cuenta su idea: Complete un formulario corto de seis pasos. Puede adjuntar archivos y pedir un acuerdo de confidencialidad antes de contarnos nada.
+2. Le respondemos con una propuesta: Leemos cada pedido nosotros mismos, le preguntamos lo que falte y le enviamos una propuesta con el trabajo, el precio y las fechas.
+3. Firmamos: Los contratos se firman en línea. Usted confirma su firma con un código que le llega por email.
+4. Construimos: Trabajamos con ayuda de inteligencia artificial, y un ingeniero con experiencia revisa cada cambio antes de entregárselo.
+5. Le entregamos: Recibe cada avance para revisarlo, y cada factura viene con un resumen del trabajo y de las horas.
+
+El pedido se puede enviar en español en https://latitude10.tech/start. Los correos y el enlace privado para seguirlo llegan en español.
