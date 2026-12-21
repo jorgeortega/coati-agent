@@ -331,6 +331,11 @@ El sitio está en español en las páginas de abajo; cada una tiene su versión 
 - Precios: https://latitude10.tech/pricing (en inglés: https://latitude10.tech/en/pricing)
 - Cómo trabajamos: https://latitude10.tech/how-we-work (en inglés: https://latitude10.tech/en/how-we-work)
 - Productos: https://latitude10.tech/products (en inglés: https://latitude10.tech/en/products)
+- Labs: https://latitude10.tech/labs (en inglés: https://latitude10.tech/en/labs)
+- El agente coatí en Databricks: https://latitude10.tech/labs/databricks-agent (en inglés: https://latitude10.tech/en/labs/databricks-agent)
+- El agente coatí en LangGraph: https://latitude10.tech/labs/langchain-agent (en inglés: https://latitude10.tech/en/labs/langchain-agent)
+- EarningsLens: el modelo pequeño fue suficiente: https://latitude10.tech/labs/earningslens (en inglés: https://latitude10.tech/en/labs/earningslens)
+- La mesa de permisos: vea trabajar a la IA: https://latitude10.tech/labs/ai-platform (en inglés: https://latitude10.tech/en/labs/ai-platform)
 - Empezar un proyecto: https://latitude10.tech/start (en inglés: https://latitude10.tech/en/start)
 
 Latitude 10 es un estudio de desarrollo de software. Nos cuenta qué necesita su empresa y lo construimos: una tienda, un sistema, una app o un asistente con IA. Paga por hora, por día o por mes, y el código es suyo.

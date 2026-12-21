@@ -1,9 +1,9 @@
 {
   "source": "latitude10: tests/agent-lab-export.test.ts",
   "files": {
-    "docs.jsonl": "7e6aa07ea5f01d51b5038bd3d098e4a25b8ecb39b66330fc46c17f2e38820faf",
+    "docs.jsonl": "e8b5ba30c0ec426d4326cb5336f98fbfbe0326b71509ffd0a8b6d56a119345af",
     "plans.jsonl": "aad58597172dd2eeac97476de6d83b0cf96ed389a8bfd3be0dd4646a9dedd6ae",
     "rules.txt": "09023099fe2dd40d4c208bc6aea2630e6aae9b3993635c65fa0261614aa0376f",
-    "site-summary.md": "52578062870fe53ac6c90c02ee849f6b677bd22433ab8b3360899263c30065a5"
+    "site-summary.md": "887a8a980edc8adf82ab51200be34cba36f40e84c2a3c7ddfa9ceb4549a6f060"
   }
 }
