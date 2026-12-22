@@ -337,6 +337,7 @@ El sitio está en español en las páginas de abajo; cada una tiene su versión 
 - EarningsLens: el modelo pequeño fue suficiente: https://latitude10.tech/labs/earningslens (en inglés: https://latitude10.tech/en/labs/earningslens)
 - La mesa de permisos: vea trabajar a la IA: https://latitude10.tech/labs/ai-platform (en inglés: https://latitude10.tech/en/labs/ai-platform)
 - Empezar un proyecto: https://latitude10.tech/start (en inglés: https://latitude10.tech/en/start)
+- Contacto: https://latitude10.tech/contact (en inglés: https://latitude10.tech/en/contact)
 
 Latitude 10 es un estudio de desarrollo de software. Nos cuenta qué necesita su empresa y lo construimos: una tienda, un sistema, una app o un asistente con IA. Paga por hora, por día o por mes, y el código es suyo.
 
