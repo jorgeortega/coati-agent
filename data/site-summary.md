@@ -313,10 +313,10 @@ Labs, AI agents we build in the open: https://latitude10.tech/labs
 
 ## Legal
 
-When an AI agent buys from Latitude 10, the person or company that runs the agent is the buyer and accepts the Terms of Service (https://latitude10.tech/terms). Payments on a blockchain or over Lightning are final. If a kit won’t run on a version listed on its page, tell us within 30 days and we’ll fix it or refund you in the same asset, to the paying address. Products are licensed, not sold, and provided as is.
+When an AI agent buys from Latitude 10, the person or company that runs the agent is the buyer and accepts the Terms of Service (https://latitude10.tech/en/terms). Payments on a blockchain or over Lightning are final. If a kit won’t run on a version listed on its page, tell us within 30 days and we’ll fix it or refund you in the same asset, to the paying address. Products are licensed, not sold, and provided as is.
 
-- [Terms of Service](https://latitude10.tech/terms)
-- [Privacy Policy](https://latitude10.tech/privacy)
+- [Terms of Service](https://latitude10.tech/en/terms)
+- [Privacy Policy](https://latitude10.tech/en/privacy)
 - [Legal notice](https://latitude10.tech/legal)
 
 ## Contact
@@ -338,6 +338,9 @@ El sitio está en español en las páginas de abajo; cada una tiene su versión 
 - La mesa de permisos: vea trabajar a la IA: https://latitude10.tech/labs/ai-platform (en inglés: https://latitude10.tech/en/labs/ai-platform)
 - Empezar un proyecto: https://latitude10.tech/start (en inglés: https://latitude10.tech/en/start)
 - Contacto: https://latitude10.tech/contact (en inglés: https://latitude10.tech/en/contact)
+- Empresa: https://latitude10.tech/company (en inglés: https://latitude10.tech/en/company)
+- Términos del servicio: https://latitude10.tech/terms (en inglés: https://latitude10.tech/en/terms)
+- Política de privacidad: https://latitude10.tech/privacy (en inglés: https://latitude10.tech/en/privacy)
 
 Latitude 10 es un estudio de desarrollo de software. Nos cuenta qué necesita su empresa y lo construimos: una tienda, un sistema, una app o un asistente con IA. Paga por hora, por día o por mes, y el código es suyo.
 
