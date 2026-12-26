@@ -317,7 +317,7 @@ When an AI agent buys from Latitude 10, the person or company that runs the agen
 
 - [Terms of Service](https://latitude10.tech/en/terms)
 - [Privacy Policy](https://latitude10.tech/en/privacy)
-- [Legal notice](https://latitude10.tech/legal)
+- [Legal notice](https://latitude10.tech/en/legal)
 
 ## Contact
 
@@ -341,6 +341,7 @@ El sitio está en español en las páginas de abajo; cada una tiene su versión 
 - Empresa: https://latitude10.tech/company (en inglés: https://latitude10.tech/en/company)
 - Términos del servicio: https://latitude10.tech/terms (en inglés: https://latitude10.tech/en/terms)
 - Política de privacidad: https://latitude10.tech/privacy (en inglés: https://latitude10.tech/en/privacy)
+- Aviso legal: https://latitude10.tech/legal (en inglés: https://latitude10.tech/en/legal)
 
 Latitude 10 es un estudio de desarrollo de software. Nos cuenta qué necesita su empresa y lo construimos: una tienda, un sistema, una app o un asistente con IA. Paga por hora, por día o por mes, y el código es suyo.
 
