@@ -363,4 +363,11 @@ Cómo trabajamos:
 4. Construimos: Trabajamos con ayuda de inteligencia artificial, y un ingeniero con experiencia revisa cada cambio antes de entregárselo.
 5. Le entregamos: Recibe cada avance para revisarlo, y cada factura viene con un resumen del trabajo y de las horas.
 
+Cómo se firman los contratos:
+
+1. Preparamos el contrato con nuestro modelo, en español y en inglés en un mismo documento, y se lo enviamos. Si las dos versiones difieren, vale la versión en inglés.
+2. Latitude 10 firma primero.
+3. Usted recibe un email con un enlace, abre el contrato y firma después de escribir un código que le enviamos por email.
+4. Ambas partes reciben el PDF firmado, y guardamos una copia con el contrato.
+
 El pedido se puede enviar en español en https://latitude10.tech/start. Los correos y el enlace privado para seguirlo llegan en español.
